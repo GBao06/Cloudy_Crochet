@@ -1,0 +1,15 @@
+/* Riêng trang chủ: thanh cuộn ngang cho hàng "Phổ biến nhất" */
+/* Thanh cuộn ngang tối giản cho hàng Sản Phẩm Phổ Biến Nhất */
+.studio-scroll::-webkit-scrollbar {
+  height: 4px;
+}
+.studio-scroll::-webkit-scrollbar-track {
+  background: #F3F2EE;
+}
+.studio-scroll::-webkit-scrollbar-thumb {
+  background: #D8D5CE;
+  border-radius: 9999px;
+}
+.studio-scroll::-webkit-scrollbar-thumb:hover {
+  background: #F4A29E;
+}

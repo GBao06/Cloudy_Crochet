@@ -1,0 +1,31 @@
+/* mochi.crochi — CSS dùng chung cho mọi trang */
+/* Thiết lập hệ thống màu nền & chữ mềm mại kiểu Muji + Kawaii */
+body {
+  background-color: #FAF9F6;
+  color: #3D3B3A;
+  font-family: 'Plus Jakarta Sans', 'Nunito', sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-logo, .font-heading {
+  font-family: 'Nunito', 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Hiệu ứng chuyển trang mượt mà */
+@keyframes galleryFadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.view-fade {
+  animation: galleryFadeIn 0.3s ease-out;
+}
+
+/* Hiệu ứng phóng nhẹ ảnh studio khi di chuột (không viền, không đổ bóng) */
+.studio-thumb svg {
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.group:hover .studio-thumb svg {
+  transform: scale(1.035);
+}
